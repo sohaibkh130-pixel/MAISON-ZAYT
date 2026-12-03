@@ -1,21 +1,3 @@
-document.addEventListener("DOMContentLoaded", () => {
-  const menuBtn = document.getElementById("menu-toggle-btn");
-  const menuPanel = document.getElementById("menu-drawer");
-
-  if (!menuBtn || !menuPanel) return;
-
-  menuBtn.addEventListener("click", () => {
-    const willOpen = menuPanel.hasAttribute("hidden");
-
-    if (willOpen) {
-      menuPanel.removeAttribute("hidden");
-      menuBtn.setAttribute("aria-expanded", "true");
-      menuBtn.textContent = "Hide Menu";
-      menuPanel.scrollIntoView({ behavior: "smooth", block: "start" });
-    } else {
-      menuPanel.setAttribute("hidden", "");
-      menuBtn.setAttribute("aria-expanded", "false");
-      menuBtn.textContent = "Menu";
-    }
-  });
-});
+const toggle=document.getElementById('toggle');const nav=document.getElementById('nav');if(toggle&&nav){toggle.addEventListener('click',()=>{nav.classList.toggle('open');toggle.textContent=nav.classList.contains('open')?'×':'☰'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.textContent='☰'}));}
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const form=document.getElementById('booking');if(form){form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form);const msg=`Reservation request%0AName: ${d.get('name')}%0APhone: ${d.get('phone')}%0ADate: ${d.get('date')}%0ATime: ${d.get('time')}%0AGuests: ${d.get('guests')}%0ANote: ${d.get('note')||'None'}`;document.getElementById('booking-note').textContent='Your reservation details are ready. Connect the form to the restaurant WhatsApp number to send them.';/* Activate after replacing the demo number: window.open(`https://wa.me/212600000000?text=${msg}`,'_blank'); */});}
