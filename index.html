@@ -1,242 +1,76 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#241310">
-  <title>MAISON ZAYT — A Modern Moroccan Table</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison Zayt</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <header class="site-header">
+    <div class="brand-wrap">
+      <img src="assets/logo.svg" alt="Maison Zayt logo" class="brand-logo" />
+      <span class="brand-name">Maison Zayt</span>
+    </div>
+  </header>
 
-<header class="header">
-  <a class="brand" href="#home">
-    <span class="brand-mark">M</span>
-    <span>MAISON ZAYT<small> A MODERN MOROCCAN TABLE</small></span>
-  </a>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#story">Our Story</a>
-    <a href="#preview">Discover</a>
-    <a href="#experience">Experience</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <a class="nav-cta" href="#reservation">Reserve a Table ↗</a>
-  <button class="mobile-toggle" aria-label="Open menu">☰</button>
-</header>
-
-<main>
-  <section class="hero" id="home">
-    <div class="hero-image"></div>
-    <div class="hero-content">
-      <p class="eyebrow">A TASTE OF MOROCCO · MADE WITH SOUL</p>
-      <p class="handwritten">A little taste of home...</p>
-      <h1>Tradition,<br><em>reimagined.</em></h1>
-      <p class="hero-description">
-        Discover a table where Moroccan heritage meets modern creativity.
-        Thoughtful ingredients, generous flavours, unforgettable moments.
+  <main class="page-main">
+    <section class="hero">
+      <p class="eyebrow">Seasonal Refreshments</p>
+      <h1>Crafted to cool you down</h1>
+      <p class="hero-copy">
+        Press the button below to open the full menu and browse every dish with its photo.
       </p>
-      <div class="hero-actions">
-        <a class="button button-gold" href="#preview">Discover Our Menu ↗</a>
-        <a class="text-link" href="#story">Our story <span>↗</span></a>
+
+      <button
+        id="menu-toggle-btn"
+        class="menu-btn"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu-drawer"
+      >
+        Menu
+      </button>
+    </section>
+
+    <section id="menu-drawer" class="menu-panel" hidden>
+      <div class="menu-header">
+        <h2>Full Menu</h2>
       </div>
-    </div>
-    <div class="hero-bottom">
-      <span>FRESH INGREDIENTS</span>
-      <span>TIMELESS RECIPES</span>
-      <span>MADE WITH LOVE</span>
-    </div>
-    <div class="hero-number">01 — 05</div>
-  </section>
 
-  <section class="intro section" id="story">
-    <div class="section-label">01 / OUR PHILOSOPHY</div>
-    <div class="intro-grid">
-      <div>
-        <p class="handwritten dark-script">More than just a meal.</p>
-        <h2>A place to slow down<br>and <em>enjoy life.</em></h2>
+      <div class="menu-grid">
+        <article class="dish-card">
+          <img
+            src="https://images.unsplash.com/photo-1513558161293-c35d7c2a1e6d?auto=format&fit=crop&w=700&q=85"
+            alt="Fresh Mint Cooler"
+          />
+          <div class="dish-body">
+            <h3>Fresh Mint Cooler</h3>
+            <p>Fresh mint, citrus and a little sparkle.</p>
+          </div>
+        </article>
+
+        <!-- Zid ba9i l-atba9 hna b nafs tari9a:
+        <article class="dish-card">
+          <img src="RABIT_TSWIRA" alt="SMIYAT_TABA9" />
+          <div class="dish-body">
+            <h3>Smiyat Taba9</h3>
+            <p>Wasf dyal taba9.</p>
+          </div>
+        </article>
+        -->
       </div>
-      <div class="intro-copy">
-        <p>
-          At Maison Zayt, every dish tells a story. Inspired by the warmth
-          of Moroccan hospitality, we bring familiar flavours into a fresh,
-          contemporary experience.
-        </p>
-        <a href="#experience" class="under-link">Discover our philosophy ↗</a>
-      </div>
-    </div>
-    <div class="intro-image">
-      <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1800&q=90" alt="Beautifully prepared restaurant food" loading="lazy">
-      <span class="image-note">THE ART OF GATHERING</span>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <section class="preview section" id="preview">
-    <div class="section-label">02 / A FIRST TASTE</div>
-    <div class="section-heading">
-      <div>
-        <p class="handwritten dark-script">Made for sharing</p>
-        <h2>A few of our <em>favourites.</em></h2>
-      </div>
-      <p>A small glimpse of what's waiting<br>for you at our table.</p>
-    </div>
+  <footer class="site-footer">
+    <p class="footer-contact">
+      <a href="mailto:contact@maisonzayt.com">contact@maisonzayt.com</a>
+      <span class="dot">·</span>
+      <a href="tel:+212600000000">+212 6 00 00 00 00</a>
+    </p>
+  </footer>
 
-    <div class="preview-grid">
-      <article class="preview-card">
-        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Moroccan salad" loading="lazy">
-        <div><span>01 / STARTER</span><h3>Garden Mezze</h3><p>Fresh seasonal vegetables, herbs and house dressing.</p></div>
-      </article>
-      <article class="preview-card">
-        <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=900&q=85" alt="Moroccan main dish" loading="lazy">
-        <div><span>02 / MAIN COURSE</span><h3>Slow Sunday Tagine</h3><p>Slow-cooked comfort with fragrant Moroccan spices.</p></div>
-      </article>
-      <article class="preview-card">
-        <img src="https://images.unsplash.com/photo-1513558161293-c35d7c2a1e6d?auto=format&fit=crop&w=900&q=85" alt="Fresh mint cooler" loading="lazy">
-        <div><span>03 / DRINK</span><h3>Fresh Mint Cooler</h3><p>Fresh mint, citrus and a little sparkle.</p></div>
-      </article>
-    </div>
-
-    <div class="menu-button-wrap">
-      <button class="button button-dark" id="showMenu">Explore Our Full Menu <span>↓</span></button>
-      <p>Our complete selection, made with care.</p>
-    </div>
-  </section>
-
-  <section class="full-menu section" id="fullMenu" hidden>
-    <div class="section-label">03 / THE FULL MENU</div>
-    <div class="menu-title">
-      <p class="handwritten dark-script">Find your new favourite</p>
-      <h2>From our kitchen<br>to <em>your table.</em></h2>
-      <p class="menu-intro">Explore our selection of starters, signature plates, desserts and refreshing drinks.</p>
-    </div>
-
-    <div class="menu-tabs">
-      <button class="menu-tab active" data-filter="all">All</button>
-      <button class="menu-tab" data-filter="starters">Starters</button>
-      <button class="menu-tab" data-filter="mains">Main courses</button>
-      <button class="menu-tab" data-filter="desserts">Desserts</button>
-      <button class="menu-tab" data-filter="drinks">Drinks</button>
-    </div>
-
-    <div class="menu-grid">
-      <article class="menu-item" data-category="starters">
-        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85" alt="Garden Mezze" loading="lazy">
-        <div class="menu-item-info"><span>STARTER</span><h3>Garden Mezze</h3><p>Seasonal vegetables, fresh herbs and a delicate house dressing.</p><strong> MAD 45</strong></div>
-      </article>
-
-      <article class="menu-item" data-category="starters">
-        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=85" alt="Fresh Garden Salad" loading="lazy">
-        <div class="menu-item-info"><span>STARTER</span><h3>Fresh Garden Salad</h3><p>Crisp greens, tomatoes, cucumber and citrus vinaigrette.</p><strong>MAD 38</strong></div>
-      </article>
-
-      <article class="menu-item" data-category="starters">
-        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85" alt="Moroccan Soup" loading="lazy">
-        <div class="menu-item-info"><span>STARTER</span><h3>Moroccan Soup</h3><p>A comforting bowl inspired by traditional Moroccan flavours.</p><strong>MAD 35</strong></div>
-      </article>
-
-      <article class="menu-item" data-category="mains">
-        <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=800&q=85" alt="Slow Sunday Tagine" loading="lazy">
-        <div class="menu-item-info"><span>MAIN COURSE</span><h3>Slow Sunday Tagine</h3><p>Slow-cooked ingredients, fragrant spices and a rich sauce.</p><strong>MAD 95</strong></div>
-      </article>
-
-      <article class="menu-item" data-category="mains">
-        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=85" alt="Grilled Signature Plate" loading="lazy">
-        <div class="menu-item-info"><span>MAIN COURSE</span><h3>Signature Grill</h3><p>Grilled to perfection with seasonal sides and house sauce.</p><strong>MAD 110</strong></div>
-      </article>
-
-      <article class="menu-item" data-category="mains">
-        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85" alt="Chef's Seasonal Plate" loading="lazy">
-        <div class="menu-item-info"><span>MAIN COURSE</span><h3>Chef's Seasonal Plate</h3><p>A creative plate inspired by the freshest ingredients.</p><strong>MAD 85</strong></div>
-      </article>
-
-      <article class="menu-item" data-category="desserts">
-        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=85" alt="Creamy dessert" loading="lazy">
-        <div class="menu-item-info"><span>DESSERT</span><h3>Vanilla Cream Delight</h3><p>Silky vanilla cream with a sweet seasonal finish.</p><strong>MAD 42</strong></div>
-      </article>
-
-      <article class="menu-item" data-category="desserts">
-        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=85" alt="Chocolate cake" loading="lazy">
-        <div class="menu-item-info"><span>DESSERT</span><h3>Chocolate Cake</h3><p>Rich chocolate layers with a delicate creamy finish.</p><strong>MAD 45</strong></div>
-      </article>
-
-      <article class="menu-item" data-category="drinks">
-        <img src="https://images.unsplash.com/photo-1513558161293-c35d7c2a1e6d?auto=format&fit=crop&w=800&q=85" alt="Fresh Mint Cooler" loading="lazy">
-        <div class="menu-item-info"><span>DRINK</span><h3>Fresh Mint Cooler</h3><p>Fresh mint, citrus and a little sparkle.</p><strong>MAD 28</strong></div>
-      </article>
-
-      <article class="menu-item" data-category="drinks">
-        <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=85" alt="Fresh lemonade" loading="lazy">
-        <div class="menu-item-info"><span>DRINK</span><h3>House Lemonade</h3><p>Freshly squeezed lemon with a refreshing finish.</p><strong>MAD 25</strong></div>
-      </article>
-
-      <article class="menu-item" data-category="drinks">
-        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=85" alt="Iced coffee" loading="lazy">
-        <div class="menu-item-info"><span>DRINK</span><h3>Iced Coffee</h3><p>Cold coffee served smooth and refreshing.</p><strong>MAD 30</strong></div>
-      </article>
-    </div>
-    <div class="menu-close-wrap"><button class="text-link" id="hideMenu">Close full menu ↑</button></div>
-  </section>
-
-  <section class="experience section" id="experience">
-    <div class="experience-image">
-      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=90" alt="Warm restaurant dining atmosphere" loading="lazy">
-    </div>
-    <div class="experience-content">
-      <div class="section-label">04 / THE EXPERIENCE</div>
-      <p class="handwritten">Good food. Good people.</p>
-      <h2>Every visit<br>is a <em>story.</em></h2>
-      <p>Come for the flavours, stay for the atmosphere. A welcoming space for long conversations, shared plates and beautiful memories.</p>
-      <a href="#reservation" class="button button-gold">Join us at the table ↗</a>
-    </div>
-  </section>
-
-  <section class="gallery section">
-    <div class="section-label">05 / LITTLE MOMENTS</div>
-    <div class="gallery-heading"><h2>Life tastes better<br><em>together.</em></h2><p>A glimpse into the Maison Zayt world.</p></div>
-    <div class="gallery-grid">
-      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Restaurant interior" loading="lazy">
-      <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Fresh food" loading="lazy">
-      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=85" alt="Dining table" loading="lazy">
-    </div>
-  </section>
-
-  <section class="reservation section" id="reservation">
-    <div class="reservation-inner">
-      <p class="handwritten">Your table is waiting</p>
-      <h2>Make room for<br><em>something lovely.</em></h2>
-      <p>Planning a special evening or simply craving something delicious?</p>
-      <a class="button button-gold" href="https://wa.me/212600000000" target="_blank" rel="noopener">Reserve via WhatsApp ↗</a>
-      <small>Replace this demo WhatsApp number with the restaurant's real number.</small>
-    </div>
-  </section>
-</main>
-
-<footer id="contact">
-  <div class="footer-main">
-    <div class="footer-brand">
-      <span class="brand-mark">M</span>
-      <h3>MAISON ZAYT</h3>
-      <p>A modern Moroccan table.<br>Rooted in tradition, made for today.</p>
-    </div>
-    <div class="footer-contact">
-      <span class="section-label">GET IN TOUCH</span>
-      <a href="https://wa.me/212600000000" target="_blank" rel="noopener" class="contact-line">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.5 0 .2 5.3.2 11.8c0 2.1.6 4.1 1.6 5.9L0 24l6.5-1.7a12 12 0 0 0 5.6 1.4h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.4ZM12.1 21.7c-1.7 0-3.4-.5-4.9-1.3l-.4-.2-3.9 1 1-3.8-.3-.4a9.8 9.8 0 1 1 8.5 4.7Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.3 3.2c.2.2 2.2 3.4 5.3 4.7.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.4Z"/></svg>
-        +212 6 00 00 00 00
-      </a>
-      <a href="mailto:hello@maisonzayt.com" class="contact-line">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm10 8.2L21.2 6H2.8L12 12.2ZM2 8v10h20V8l-10 6.7L2 8Z"/></svg>
-        hello@maisonzayt.com
-      </a>
-    </div>
-  </div>
-  <div class="footer-bottom"><span>© 2026 MAISON ZAYT</span><span>MADE WITH CARE · MOROCCO</span></div>
-</footer>
-
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
